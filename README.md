@@ -3,6 +3,6 @@
 
 I got tired of renewing the stupid license, these mods have a spoofed commercial license.
 
-All files are the entire axiom mod, so you don't need the original one.
+Jars are the entire axiom mod, so you don't need the original one.
 
 since the files are too big to upload to the repo I will add then to the releases
